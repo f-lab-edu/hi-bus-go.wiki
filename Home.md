@@ -23,6 +23,5 @@
 + 라이브러리 및 기능 추가 시 이유있는 선택과 사용 목적 고려
 
 ### ERD
-![Demo_Blog_20200730_47_52](https://user-images.githubusercontent.com/29122916/88919409-00ea9880-d2a6-11ea-9ccd-3fccca6d26f3.png)
-
+![Demo_Blog_20200730_42_49](https://user-images.githubusercontent.com/29122916/88924064-ae14df00-d2ad-11ea-90dd-3514e9d7679f.png)
 
