@@ -23,5 +23,6 @@
 + 라이브러리 및 기능 추가 시 이유있는 선택과 사용 목적 고려
 
 ### ERD
-읽기 전용 url(비밀번호 5ez653)  https://aquerytool.com:443/aquerymain/index/?rurl=70475dc0-1cb5-4573-a864-93e68f4ddcaa
-![hi-bus-go_20200803_40_13](https://user-images.githubusercontent.com/29122916/89126619-f6d4ce00-d521-11ea-827a-bb5560978604.png)
+읽기 전용 url(비밀번호 5ez653)
+https://aquerytool.com:443/aquerymain/index/?rurl=70475dc0-1cb5-4573-a864-93e68f4ddcaa
+![hi-bus-go_20200804_02_33](https://user-images.githubusercontent.com/29122916/89303063-a044cc80-d6a6-11ea-94aa-513058258af7.png)
