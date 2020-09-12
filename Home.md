@@ -25,4 +25,5 @@
 ### ERD
 읽기 전용 url(비밀번호 5ez653)
 https://aquerytool.com:443/aquerymain/index/?rurl=70475dc0-1cb5-4573-a864-93e68f4ddcaa
-![hi-bus-go_20200811_02_03](https://user-images.githubusercontent.com/29122916/89872837-7cc4d900-dbf4-11ea-9e2c-47118e9359bc.png)
+![hi-bus-go_20200913_26_30](https://user-images.githubusercontent.com/29122916/93001228-92694d80-f568-11ea-8f7b-27248510def4.png)
+
